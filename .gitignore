@@ -1,0 +1,4 @@
+roc_presencia.png
+__pycache__/
+genera*.pyc
+.venv/

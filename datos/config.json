@@ -1,0 +1,13 @@
+{
+  "imagenes": 2724,
+  "device": "cpu",
+  "hilos": 4,
+  "entrada": 640,
+  "torch": "2.11.0+cpu",
+  "torchvision": "0.26.0+cpu",
+  "ultralytics": "8.4.196",
+  "anotaciones_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "pesos_yolo_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "pesos_faster_sha256": "907ea3f91ff92242bc1baea8049276a3e76bca48ce7560bd268cc029f37977b5",
+  "referencia_sha256": "d3a58c2f41ecec3551072896b37e92395c1c1036939e11b8cddc22fcbca1d37e"
+}
