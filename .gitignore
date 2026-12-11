@@ -2,3 +2,8 @@ roc_presencia.png
 __pycache__/
 genera*.pyc
 .venv/
+corrida_*/
+/imagenes_2724.zip
+/*.pt
+/*.pth
+/instances_val2017.json
